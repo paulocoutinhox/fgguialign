@@ -1,0 +1,4 @@
+package_name=dev.axmol.demo
+project_type=cpp
+engine_version=2.9.0
+
